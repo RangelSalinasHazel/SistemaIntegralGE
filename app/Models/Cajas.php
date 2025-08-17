@@ -1,0 +1,25 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Factories\HasFactory;
+use Illuminate\Database\Eloquent\Model;
+
+
+class Cajas extends Model
+{
+    use HasFactory;
+    protected $table = 'cajas';
+
+    protected $fillable = [
+
+        'fecha',
+        'saldo_inicial',
+        'moneda',
+        'ingresos',
+        'egresos',
+        'estado'
+    ];
+    public $timestamps=false;
+
+}
